@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: service_discovery
+
+server:
+  port: 8761
+
+eureka:
+  instance:
+    client: localhost  # This line seems incorrect (more below)
+  client:
+    fetch-registry: false
+    register-with-eureka: false
